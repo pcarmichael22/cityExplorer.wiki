@@ -3,6 +3,8 @@ html forms demo
 -// middleware - functions that run in the middle of your code
 
 `app.use` - this tells express to use the function passed in the middle
+`app.use(express.urlencoded({extended: true}));`
+this line of code takes all the form data and stores it in the request.body
 
 `App.use(express.static(‘./public’));`
 This allows us to take inputs from the front end and send them to the server / database
