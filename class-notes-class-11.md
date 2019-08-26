@@ -42,6 +42,10 @@ response.render('')
 // when using EJS my file needs to live in a "views" folder
 You can write vanilla html in a .ejs file. It allows your browser to render it like html
 
+//syntax for making things appear in EJS is <%= this evaluates the js and prints to the page %>
+
+the equal symbol means that it will print to the screen
+
 
 
 
